@@ -1,16 +1,13 @@
 import { Entrada, Prediccion } from "@/models/Prediccion";
 
-// PASO 2: respuesta simulada.
-// Cuando el backend esté listo, este archivo usará fetch.
-const ETIQUETAS = ["Clase A", "Clase B", "Clase C"]; // cámbialas
+const API_URL = process.env.EXPO_PUBLIC_API_URL;
 
 export async function predecir(entrada: Entrada): Promise<Prediccion> {
-  // Simula la espera de la red (0.8 s)
-  await new Promise((r) => setTimeout(r, 800));
-
-  const i = Math.floor(Math.random() * ETIQUETAS.length);
-  return {
-    etiqueta: ETIQUETAS[i],
-    confianza: Number((0.6 + Math.random() * 0.4).toFixed(2)),
-  };
+  const res = await fetch(`${API_URL}/predict`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(entrada),
+  });
+  if (!res.ok) throw new Error(`Error ${res.status}`);
+  return res.json();
 }

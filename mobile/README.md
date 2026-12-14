@@ -1,56 +1,72 @@
-# Welcome to your Expo app 👋
+# 🌎 Lexicon – Diccionario Multilingüe
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📖 Descripción del proyecto
 
-## Get started
+**Lexicon** es una aplicación diseñada para explorar palabras de diferentes idiomas y conocer sus significados en español. Su propósito es facilitar el aprendizaje de vocabulario, ayudar a descubrir nuevas expresiones y fomentar el interés por otras lenguas y culturas.
 
-1. Install dependencies
+La aplicación permite consultar palabras, identificar el idioma al que pertenecen y conocer su significado de una manera sencilla y accesible.
 
-   ```bash
-   npm install
-   ```
+## 🎯 Objetivo
 
-2. Start the app
+Desarrollar una herramienta digital que facilite la búsqueda y comprensión de palabras en distintos idiomas, promoviendo el aprendizaje de vocabulario y la diversidad lingüística.
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Características principales
 
-In the output, you'll find options to open the app in a
+- 🌐 Consulta de palabras de diferentes idiomas.
+- 📚 Visualización del significado de cada palabra.
+- 🔎 Búsqueda de vocabulario.
+- 🗣️ Identificación del idioma de origen.
+- 📖 Aprendizaje de nuevas palabras y expresiones.
+- 💡 Interfaz sencilla y fácil de utilizar.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠️ Tecnologías utilizadas
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Python.
+- Agrega aquí las bibliotecas o frameworks utilizados.
+- Visual Studio Code.
 
-## Get a fresh project
+## ⚙️ Instalación
 
-When you're ready, run:
+1. Descargar o clonar el repositorio.
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Instalar las dependencias necesarias.
+4. Ejecutar la aplicación.
+
+## ▶️ Ejecución
+
+Si el archivo principal se llama `main.py`, puedes ejecutar:
 
 ```bash
-npm run reset-project
+python main.py
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## 📌 Ejemplo de funcionamiento
 
-### Other setup steps
+| Idioma | Palabra | Significado |
+|---|---|---|
+| Inglés | Love | Amor |
+| Francés | Bonjour | Buenos días |
+| Italiano | Ciao | Hola / Adiós |
+| Alemán | Danke | Gracias |
+| Japonés | Arigatō | Gracias |
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 🎓 Público objetivo
 
-## Learn more
+Lexicon está dirigido a estudiantes, personas interesadas en aprender idiomas y usuarios que desean descubrir el significado de palabras de diferentes partes del mundo.
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🚀 Futuras mejoras
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Incorporar más idiomas.
+- Agregar pronunciación de las palabras.
+- Incluir ejemplos de uso en oraciones.
+- Implementar categorías de vocabulario.
+- Guardar palabras favoritas.
+- Agregar traducciones entre diferentes idiomas.
 
-## Join the community
+## 👨‍💻 Autor
 
-Join our community of developers creating universal apps.
+Nombre: Escribe aquí tu nombre.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 Licencia
+
+Proyecto desarrollado con fines educativos.
