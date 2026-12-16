@@ -1,7 +1,7 @@
-
 import { FlatList, StyleSheet, Text } from "react-native";
 import { useHistorialViewModel } from "@/viewmodels/useHistorialViewModel";
 import TarjetaResultado from "@/views/components/TarjetaResultado";
+import { colores, espacio, letra } from "@/views/tema";
 
 export default function HistorialScreen() {
   const vm = useHistorialViewModel();
@@ -23,6 +23,7 @@ export default function HistorialScreen() {
 }
 
 const styles = StyleSheet.create({
-  lista: { padding: 16, gap: 12 },
-  vacio: { margin: 24, fontSize: 16, color: "#5A6170" },
+  lista: { padding: espacio.l, gap: espacio.m },
+  vacio: { margin: espacio.xl, fontSize: letra.normal, color: colores.textoSuave,
+           textAlign: "center" },
 });
